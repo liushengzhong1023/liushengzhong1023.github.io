@@ -12,6 +12,9 @@ author_profile: true
 ## 2027
 * Yatong Chen, Bowen He, Chenzhi Hu, Xinkai Wang, Lixin Yang, Xiaomin Ouyang, **Shengzhong Liu**, Liang Liu, Cewu Lu, Fan Wu, Guihai Chen, "TRACE: Consolidating Embodied Experience into Executable On-Device Skills", in Proc. ACM MobiCom 2027, Athens, Greece, October 2027.
 * Wei Wang, Qian Zan, Haoyu Tong, Huiyang Xu, **Shengzhong Liu**, Junzhao Du, Fan Wu, Guihai Chen, "DeltaNPU: Rethinking Gated DeltaNet Execution for Efficient LLM Inference on Mobile NPUs", in Proc. ACM MobiCom 2027, Athens, Greece, October 2027.
+* Qian Zan, Wei Wang, Yatong Chen, Hao Zhong, **Shengzhong Liu**, Chong Zhu, Fan Wu, Guihai Chen, "MessageFlow: Proactive Message-Aware Execution for Efficient On-Device Multi-Agent Systems", in Proc. ICLR 2027, San Francisco, USA, April 2027.
+* Bowen He, Hangyi Liu, Yatong Chen, Chenzhi Hu, Yuan Wang, Yao Yang, Bohong Xiao, **Shengzhong Liu**, Fan Wu, Guihai Chen, "LAMP: Learnability- and Horizon-Aware On-Policy Distillation from Privilege Modality", in Proc. ICLR 2027, San Francisco, USA, April 2027.
+* Junyi Chen, Chenzhi Hu, Yuhang Xu, Juntong Wu, Yifei Liu, Yuanfan Li, Rui Yang, Liujie Zhang, Weihang Chen, **Shengzhong Liu**, Fan Wu, Guihai Chen, "When Is Reuse Worth Replacing Exploration? Quality-Constrained Rollout Allocation for Stateful Agentic Reinforcement Learning", in Proc. ICLR 2027, San Francisco, USA, April 2027.
 
 ## 2026
 * Huiyang Xu, Bo Li, Chuan Yang, **Shengzhong Liu**, Bo Chen, Yeming Xiao, Ting Zhou, Hengsheng Lun, "Training-Free Continual Evolution for LMM-Powered GUI Agents on Resource-Constrained Networks", in IEEE Network, December 2026.
